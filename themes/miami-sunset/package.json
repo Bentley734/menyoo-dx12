@@ -1,0 +1,12 @@
+{
+  "name": "menyoo-miami-sunset",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Artwork source for the Miami Sunset theme",
+  "scripts": {
+    "build": "node art/build.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

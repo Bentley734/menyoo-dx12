@@ -1,4 +1,16 @@
-# Menyoo DX12
+# Miami Sunset for Menyoo DX12
+
+![Menyoo lettering over a sunset on the bay](themes/miami-sunset/assets/Headers/MiamiSunset.png)
+
+This fork adds a **Miami Sunset** theme for the [official Menyoo DX12 v4.3.0 trainer](https://github.com/joeplenty/menyoo-dx12/releases/tag/v4.3.0). It pairs a navy menu with a peach selection bar, neon pink accents, Outfit Medium lettering and 19 custom icons. The theme uses Menyoo’s built-in appearance controls and keeps the original trainer binary and key bindings intact.
+
+**[Preview, install and restore Miami Sunset](themes/miami-sunset/README.md)** · [Artwork source](themes/miami-sunset/art) · [Color settings](themes/miami-sunset/theme.json)
+
+Already running Menyoo? Go straight to the [theme instructions](themes/miami-sunset/README.md#install). The original trainer setup begins below.
+
+---
+
+## Menyoo DX12
 
 A modular DirectX 12 trainer, overlay, and 1:1 shared-world co-op mod menu for Windows.
 

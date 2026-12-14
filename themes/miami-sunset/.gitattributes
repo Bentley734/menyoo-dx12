@@ -1,0 +1,6 @@
+theme.json text eol=lf
+*.cjs text eol=lf
+*.ps1 text eol=lf
+*.png binary
+*.ttf binary
+**/OFL.txt -text

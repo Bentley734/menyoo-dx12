@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "modern_ui": "true",
+    "Titlebox_Globe": "false",
+    "centre_title": "true",
+    "centre_options": "false",
+    "centre_breaks": "true"
+  },
+  "colours": {
+    "gradients": "true",
+    "rainbow_mode": "false",
+    "thin_line_over_footer": "true",
+    "titlebox_R": "255",
+    "titlebox_G": "81",
+    "titlebox_B": "141",
+    "titlebox_A": "251",
+    "BG_R": "12",
+    "BG_G": "16",
+    "BG_B": "40",
+    "BG_A": "240",
+    "titletext_R": "255",
+    "titletext_G": "245",
+    "titletext_B": "239",
+    "titletext_A": "255",
+    "optiontext_R": "255",
+    "optiontext_G": "245",
+    "optiontext_B": "246",
+    "optiontext_A": "255",
+    "selectedtext_R": "26",
+    "selectedtext_G": "17",
+    "selectedtext_B": "43",
+    "selectedtext_A": "255",
+    "optionbreaks_R": "255",
+    "optionbreaks_G": "183",
+    "optionbreaks_B": "143",
+    "optionbreaks_A": "255",
+    "optioncount_R": "26",
+    "optioncount_G": "17",
+    "optioncount_B": "43",
+    "optioncount_A": "255",
+    "selectionhi_R": "255",
+    "selectionhi_G": "179",
+    "selectionhi_B": "139",
+    "selectionhi_A": "250",
+    "accent_R": "255",
+    "accent_G": "72",
+    "accent_B": "144"
+  },
+  "fonts": {
+    "custom_font_path": "Outfit-Medium.ttf"
+  },
+  "display": {
+    "custom_header_path": "MiamiSunset.png"
+  }
+}
